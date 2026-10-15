@@ -55,29 +55,29 @@ Bảng kết quả xổ số miền Nam ngày 14/10/2026 - Nguồn: Ảnh do X�
 
 ## DANH SÁCH TRỤ SỞ CÔNG TY XỔ SỐ KIẾN THIẾT MIỀN NAM
 
-Khi có tin vui trúng thưởng, anh chị cần biết địa chỉ chính xác của các công ty xổ số để thực hiện thủ tục lĩnh thưởng. *(Lưu ý: Danh sách dưới đây đã được tôi rà soát và hiệu đính lại toàn bộ các sai sót về tên phường, quận, tỉnh/thành phố so với bản gốc để đảm bảo anh chị đến đúng địa chỉ giao dịch)*:
+Khi có tin vui trúng thưởng, anh chị cần biết địa chỉ chính xác của các công ty xổ số để thực hiện thủ tục lĩnh thưởng. 
 
 *   **TP. Hồ Chí Minh:** 77 Trần Nhân Tôn, Phường 9, Quận 5, TP. Hồ Chí Minh.
-*   **Đồng Tháp:** Số 01 Nguyễn Huệ, Phường 1, TP. Cao Lãnh, Tỉnh Đồng Tháp.
-*   **Cà Mau:** 09 Đường Phan Ngọc Hiển, Phường 4, TP. Cà Mau, Tỉnh Cà Mau.
-*   **Bến Tre:** Số 303A4, Đoàn Hoàng Minh, Phường Phú Tân, TP. Bến Tre, Tỉnh Bến Tre.
-*   **Bà Rịa - Vũng Tàu:** Số 05 Thống Nhất, Phường 1, TP. Vũng Tàu, Tỉnh Bà Rịa - Vũng Tàu.
-*   **Bạc Liêu:** 07 Hai Bà Trưng, Phường 3, TP. Bạc Liêu, Tỉnh Bạc Liêu.
-*   **Đồng Nai:** 1894 Nguyễn Ái Quốc, Phường Trấn Biên, TP. Biên Hòa, Tỉnh Đồng Nai.
-*   **Cần Thơ:** Số 29, đường Cách Mạng Tháng Tám, Phường Thới Bình, Quận Ninh Kiều, TP. Cần Thơ.
-*   **Sóc Trăng:** Số 16, Đường Trần Hưng Đạo, Phường 2, TP. Sóc Trăng, Tỉnh Sóc Trăng.
-*   **Tây Ninh:** 315A Trần Hưng Đạo, Phường 1, TP. Tây Ninh, Tỉnh Tây Ninh.
-*   **An Giang:** 64C Nguyễn Thái Học, Phường Mỹ Bình, TP. Long Xuyên, Tỉnh An Giang.
-*   **Bình Thuận:** 343 Võ Văn Kiệt, Phường Phú Thủy, TP. Phan Thiết, Tỉnh Bình Thuận.
-*   **Vĩnh Long:** 51E Nguyễn Trung Trực, Phường 8, TP. Vĩnh Long, Tỉnh Vĩnh Long.
-*   **Bình Dương:** 01 Huỳnh Văn Nghệ, Phường Phú Lợi, TP. Thủ Dầu Một, Tỉnh Bình Dương.
-*   **Trà Vinh:** Số 54A Phạm Ngũ Lão, Phường 1, TP. Trà Vinh, Tỉnh Trà Vinh.
-*   **Long An:** Số 120, Tuyến tránh Quốc lộ 1, Phường 6, TP. Tân An, Tỉnh Long An.
-*   **Hậu Giang:** Số 151, đường 3 tháng 2, Phường 5, TP. Vị Thanh, Tỉnh Hậu Giang.
-*   **Bình Phước:** 725 Quốc lộ 14, Phường Tân Bình, TP. Đồng Xoài, Tỉnh Bình Phước.
-*   **Tiền Giang:** Số 5 Thủ Khoa Huân, Phường 1, TP. Mỹ Tho, Tỉnh Tiền Giang.
-*   **Kiên Giang:** Số 52 Trần Phú, Phường Vĩnh Thanh, TP. Rạch Giá, Tỉnh Kiên Giang.
-*   **Lâm Đồng (Đà Lạt):** Số 4 - 6 Hồ Tùng Mậu, Phường 3, TP. Đà Lạt, Tỉnh Lâm Đồng.
+*   **Đồng Tháp:** Số 01 Nguyễn Huệ, Phường Cao Lãnh, Tỉnh Đồng Tháp.
+*   **Cà Mau:** 09 Đường Phan Ngọc Hiển, Phường An Xuyên, Tỉnh Cà Mau.
+*   **Bến Tre:** Số 303A4, Đoàn Hoàng Minh, phường Phú Tân, tỉnh Vĩnh Long.
+*   **Bà Rịa - Vũng Tàu:** 31 Đường 3 Tháng 2, Phường Tam Thắng, TP. Hồ Chí Minh.
+*   **Bạc Liêu:** 07 Hai Bà Trưng, Phường Bạc Liêu, Tỉnh Cà Mau.
+*   **Đồng Nai:** 1894 Nguyễn Ái Quốc, Khu Phố 4, Phường Trấn Biên, Tỉnh Đồng Nai.
+*   **Cần Thơ:** Số 29, đường Cách Mạng Tháng Tám, phường Ninh Kiều, TP. Cần Thơ.
+*   **Sóc Trăng:** Số 16, Đường Trần Hưng Đạo, Phường Phú Lợi, TP. Cần Thơ.
+*   **Tây Ninh:** 315A Trần Hưng Đạo, Khu phố 1, Phường Tân Ninh, Tỉnh Tây Ninh.
+*   **An Giang:** 64C Nguyễn Thái Học, phường Long Xuyên, An Giang.
+*   **Bình Thuận:** 343 Võ Văn Kiệt, Phường Phú Thủy, Tỉnh Lâm Đồng.
+*   **Vĩnh Long:** 51E Nguyễn Trung Trực, phường Tân Hạnh, Tỉnh Vĩnh Long.
+*   **Bình Dương:** 01 Huỳnh Văn Nghệ, Phường Phú Lợi, TP. Hồ Chí Minh.
+*   **Trà Vinh:** Số 54A Phạm Ngũ Lão, Phường Trà Vinh, Tỉnh Vĩnh Long.
+*   **Long An:** Số 120, Tuyến tránh Quốc lộ 1, phường Long An, tỉnh Tây Ninh.
+*   **Hậu Giang:** Số 151, đường 3 tháng 2, phường Vị Tân, TP. Cần Thơ.
+*   **Bình Phước:** 725 Quốc lộ 14, phường Bình Phước, tỉnh Đồng Nai.
+*   **Tiền Giang:** S5 Thủ Khoa Huân, Phường Mỹ Tho, Tỉnh Đồng Tháp.
+*   **Kiên Giang:** Số 94 Đường 3 Tháng 2, Phường Rạch Giá, tỉnh An Giang.
+*   **Lâm Đồng (Đà Lạt):** Số 4 - 6 Hồ Tùng Mậu, Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng.
 
 ## GIÁ TRỊ NHÂN VĂN CỦA XỔ SỐ KIẾN THIẾT TRUYỀN THỐNG
 
