@@ -9,6 +9,7 @@ Chào mừng anh chị đã đến với không gian trải nghiệm số hiện
 Việc nắm bắt chính xác thời gian giúp anh chị có thể sắp xếp công việc và theo dõi trực tiếp các kỳ quay một cách chủ động nhất.
 
 ![](https://static.zenn.studio/user-upload/83a04848a4f7-20261015.png)
+
 Ảnh Internet
 
 ## LỊCH MỞ THƯỞNG CÁC ĐÀI MIỀN NAM TRONG TUẦN
@@ -28,7 +29,9 @@ Khu vực miền Nam có tổng cộng 21 đài quay thưởng thay phiên nhau 
 ## TRẢI NGHIỆM TRA CỨU KẾT QUẢ XSMN 30 NGÀY TRỰC TUYẾN
 
 Hiện nay, việc xem lại lịch sử kết quả nhiều kỳ là nhu cầu thiết yếu của rất nhiều người. Thay vì phải lưu trữ đống giấy tờ lộn xộn, anh chị chỉ cần sử dụng các tính năng thông minh trên nền tảng số. Giao diện tra cứu được thiết kế tối giản, tốc độ tải trang mượt mà giúp anh chị dễ dàng lướt qua bảng **[xsmn 30 ngày](https://xosodaiphat.com/xsmn-30-ngay.html)** gần nhất mà không gặp tình trạng giật lag hay mỏi mắt. Mọi dữ liệu đều được cập nhật nhanh chóng, chuẩn xác và tiện lợi tại trang web Xổ số Đại Phát, mang đến cho anh chị một cái nhìn toàn diện về các kỳ quay thưởng đã qua.
+
 ![](https://static.zenn.studio/user-upload/c4800b67f577-20261015.png)
+
 Bảng kết quả xổ số miền Nam ngày 14/10/2026 - Nguồn: Ảnh do Xổ Số Đại Phát cung cấp
 ### Cách xem số dễ dàng trên điện thoại
 
@@ -57,27 +60,27 @@ Bảng kết quả xổ số miền Nam ngày 14/10/2026 - Nguồn: Ảnh do X�
 
 Khi có tin vui trúng thưởng, anh chị cần biết địa chỉ chính xác của các công ty xổ số để thực hiện thủ tục lĩnh thưởng. 
 
-*   **TP. Hồ Chí Minh:** 77 Trần Nhân Tôn, Phường 9, Quận 5, TP. Hồ Chí Minh.
-*   **Đồng Tháp:** Số 01 Nguyễn Huệ, Phường Cao Lãnh, Tỉnh Đồng Tháp.
-*   **Cà Mau:** 09 Đường Phan Ngọc Hiển, Phường An Xuyên, Tỉnh Cà Mau.
-*   **Bến Tre:** Số 303A4, Đoàn Hoàng Minh, phường Phú Tân, tỉnh Vĩnh Long.
-*   **Bà Rịa - Vũng Tàu:** 31 Đường 3 Tháng 2, Phường Tam Thắng, TP. Hồ Chí Minh.
-*   **Bạc Liêu:** 07 Hai Bà Trưng, Phường Bạc Liêu, Tỉnh Cà Mau.
-*   **Đồng Nai:** 1894 Nguyễn Ái Quốc, Khu Phố 4, Phường Trấn Biên, Tỉnh Đồng Nai.
-*   **Cần Thơ:** Số 29, đường Cách Mạng Tháng Tám, phường Ninh Kiều, TP. Cần Thơ.
-*   **Sóc Trăng:** Số 16, Đường Trần Hưng Đạo, Phường Phú Lợi, TP. Cần Thơ.
-*   **Tây Ninh:** 315A Trần Hưng Đạo, Khu phố 1, Phường Tân Ninh, Tỉnh Tây Ninh.
-*   **An Giang:** 64C Nguyễn Thái Học, phường Long Xuyên, An Giang.
-*   **Bình Thuận:** 343 Võ Văn Kiệt, Phường Phú Thủy, Tỉnh Lâm Đồng.
-*   **Vĩnh Long:** 51E Nguyễn Trung Trực, phường Tân Hạnh, Tỉnh Vĩnh Long.
-*   **Bình Dương:** 01 Huỳnh Văn Nghệ, Phường Phú Lợi, TP. Hồ Chí Minh.
-*   **Trà Vinh:** Số 54A Phạm Ngũ Lão, Phường Trà Vinh, Tỉnh Vĩnh Long.
-*   **Long An:** Số 120, Tuyến tránh Quốc lộ 1, phường Long An, tỉnh Tây Ninh.
-*   **Hậu Giang:** Số 151, đường 3 tháng 2, phường Vị Tân, TP. Cần Thơ.
-*   **Bình Phước:** 725 Quốc lộ 14, phường Bình Phước, tỉnh Đồng Nai.
-*   **Tiền Giang:** S5 Thủ Khoa Huân, Phường Mỹ Tho, Tỉnh Đồng Tháp.
-*   **Kiên Giang:** Số 94 Đường 3 Tháng 2, Phường Rạch Giá, tỉnh An Giang.
-*   **Lâm Đồng (Đà Lạt):** Số 4 - 6 Hồ Tùng Mậu, Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng.
+* Công ty Xổ số TP. Hồ Chí Minh tọa lạc tại số 77 Trần Nhân Tôn, Phường An Đông, TP. Hồ Chí Minh.
+* Công ty Xổ số Đồng Tháp tọa lạc tại số 01 Nguyễn Huệ, Phường Cao Lãnh, Tỉnh Đồng Tháp.
+* Công ty Xổ số Cà Mau tọa lạc tại số 09 Đường Phan Ngọc Hiển, Phường An Xuyên, Tỉnh Cà Mau.
+* Công ty Xổ số Bến Tre tọa lạc tại số 303A4, Đoàn Hoàng Minh, phường Phú Tân, tỉnh Vĩnh Long.
+* Công ty Xổ số Bà Rịa - Vũng Tàu tọa lạc tại số 31 Đường 3 Tháng 2, Phường Tam Thắng, TP. Hồ Chí Minh.
+* Công ty Xổ số Bạc Liêu tọa lạc tại số 07 Hai Bà Trưng, Phường Bạc Liêu, Tỉnh Cà Mau.
+* Công ty Xổ số Đồng Nai tọa lạc tại số 1894 Nguyễn Ái Quốc, Khu Phố 4, Phường Trấn Biên, Tỉnh Đồng Nai.
+* Công ty Xổ số Cần Thơ tọa lạc tại số 29, đường Cách Mạng Tháng Tám, phường Ninh Kiều, TP. Cần Thơ.
+* Công ty Xổ số Sóc Trăng tọa lạc tại số 16, Đường Trần Hưng Đạo, Phường Phú Lợi, TP. Cần Thơ.
+* Công ty Xổ số Tây Ninh tọa lạc tại số 315A Trần Hưng Đạo, Khu phố 1, Phường Tân Ninh, Tỉnh Tây Ninh.
+* Công ty Xổ số An Giang tọa lạc tại số 64C Nguyễn Thái Học, phường Long Xuyên, An Giang.
+* Công ty Xổ số Bình Thuận tọa lạc tại số 343 Võ Văn Kiệt, Phường Phú Thủy, Tỉnh Lâm Đồng.
+* Công ty Xổ số Vĩnh Long tọa lạc tại số 51E Nguyễn Trung Trực, phường Tân Hạnh, Tỉnh Vĩnh Long.
+* Công ty Xổ số Bình Dương tọa lạc tại số 01 Huỳnh Văn Nghệ, Phường Phú Lợi, TP. Hồ Chí Minh.
+* Công ty Xổ số Trà Vinh tọa lạc tại số 54A Phạm Ngũ Lão, Phường Trà Vinh, Tỉnh Vĩnh Long.
+* Công ty Xổ số Long An tọa lạc tại số 120, Tuyến tránh Quốc lộ 1, phường Long An, tỉnh Tây Ninh.
+* Công ty Xổ số Hậu Giang tọa lạc tại số 151, đường 3 tháng 2, phường Vị Tân, TP. Cần Thơ.
+* Công ty Xổ số Bình Phước tọa lạc tại số 725 Quốc lộ 14, phường Bình Phước, tỉnh Đồng Nai.
+* Công ty Xổ số Tiền Giang tọa lạc tại số S5 Thủ Khoa Huân, Phường Mỹ Tho, Tỉnh Đồng Tháp.
+* Công ty Xổ số Kiên Giang tọa lạc tại số 94 Đường 3 Tháng 2, Phường Rạch Giá, tỉnh An Giang.
+* Công ty Xổ số Lâm Đồng tọa lạc tại số 4 - 6 Hồ Tùng Mậu, Phường Xuân Hương, Đà Lạt, Tỉnh Lâm Đồng.
 
 ## GIÁ TRỊ NHÂN VĂN CỦA XỔ SỐ KIẾN THIẾT TRUYỀN THỐNG
 
